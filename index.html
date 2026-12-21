@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AWS Cloud Cost & Infrastructure Monitoring Dashboard | LearnAndBuildWithRutuja</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="wrap"><p class="brand">LearnAndBuildWithRutuja</p>
+<h1>AWS Cloud Cost &amp; Infrastructure Monitoring Dashboard</h1>
+<p class="sub">By Rutuja Naik &middot; DevOps Engineer &middot; Power BI project &middot; Sample data, Jan&ndash;Dec 2025</p></div></header>
+<main class="wrap">
+<section class="filters card">
+<label>Service <select id="fService"><option value="">All services</option></select></label>
+<label>Environment <select id="fEnv"><option value="">All environments</option></select></label>
+<label>Month <select id="fMonth"><option value="">All months</option></select></label>
+<button id="reset">Reset filters</button>
+</section>
+<section class="kpis" id="kpis"></section>
+<section class="grid2">
+<div class="card"><h2>Monthly Cloud Cost Trend</h2><canvas id="trend" height="260"></canvas></div>
+<div class="card"><h2>Cost by AWS Service</h2><canvas id="byService" height="260"></canvas></div>
+</section>
+<section class="grid3">
+<div class="card"><h2>Infrastructure Health</h2><div id="health"></div></div>
+<div class="card"><h2>Incidents by Priority</h2><canvas id="incChart" height="220"></canvas><div id="incStats"></div></div>
+<div class="card"><h2>Deployments</h2><canvas id="depChart" height="220"></canvas><div id="depStats"></div></div>
+</section>
+<section class="card"><h2>Top Resources by Cost (full year)</h2><div class="tableWrap"><table id="topTable">
+<thead><tr><th>Resource</th><th>Service</th><th>Region</th><th>Environment</th><th>Team</th><th>Type</th><th>Status</th><th>Cost</th><th>Potential Saving</th><th>Avg CPU</th></tr></thead><tbody></tbody></table></div></section>
+<section class="card"><h2>Key Insights</h2><ul id="insights"></ul>
+<h2>About this project</h2>
+<p>This dashboard combines cloud cost, infrastructure health, incidents and CI/CD deployments in one view &mdash; the same model built in Power BI with a star schema (fact_cloud_cost, fact_incidents, fact_deployments, dim_date, dim_service, dim_resource), Power Query cleaning and DAX measures such as Total Cost, Potential Saving %, Uptime %, MTTR, SLA Met % and Deployment Success %.</p>
+<p><strong>Skills:</strong> Power BI, DAX, Power Query, Data Modelling, AWS (EC2, S3, RDS, Lambda, ECS), Jenkins CI/CD, Monitoring, Cost Optimization</p></section>
+</main>
+<footer><div class="wrap">LearnAndBuildWithRutuja &middot; Rutuja Naik &middot; AWS Cloud Cost &amp; Infrastructure Monitoring Dashboard</div></footer>
+<script src="script.js"></script>
+</body></html>
